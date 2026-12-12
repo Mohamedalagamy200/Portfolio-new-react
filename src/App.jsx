@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowUpRight,
   Award,
@@ -30,6 +30,27 @@ import {
   certifications,
 } from "./data";
 import { SiGithub } from "react-icons/si";
+
+
+function useScrollReveal() {
+  useEffect(() => {
+    const els = document.querySelectorAll(
+      ".section-heading, .project-card, .future-project-card, .skill-card, .fact-card, .education-card, .learning-panel, .about-main, .contact-card"
+    );
+    els.forEach((el, i) => {
+      el.classList.add("reveal");
+      el.style.transitionDelay = `${(i % 3) * 90}ms`;
+    });
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add("is-visible"); io.unobserve(e.target); }
+      }),
+      { threshold: 0.12 }
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+}
 
 function SectionHeading({ eyebrow, title, description }) {
   return (
@@ -551,6 +572,7 @@ function Footer() {
 }
 
 export default function App() {
+  useScrollReveal();
   return (
     <div className="app">
       <Navbar />

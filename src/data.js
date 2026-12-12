@@ -193,6 +193,7 @@ export const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     image: personalPortfolioImage,
     github: "https://github.com/Mohamedalagamy200/personal-portfolio-website",
+    live: "https://mohamedalagamy200.github.io/personal-portfolio-website/",
   },
   {
     id: "book-reviews-api",
@@ -205,6 +206,7 @@ export const projects = [
     technologies: ["Node.js", "Express.js", "REST API", "JWT"],
     image: bookReviewsImage,
     github: "https://github.com/Mohamedalagamy200/book-reviews-api",
+    live: "https://mohamedalagamy200.github.io/book-reviews-api/",
   },
   {
     id: "emotion-detector-flask",
@@ -217,6 +219,7 @@ export const projects = [
     technologies: ["Python", "Flask", "Watson NLP", "JavaScript"],
     image: emotionDetectorImage,
     github: "https://github.com/Mohamedalagamy200/emotion-detector-flask",
+    live: "https://mohamedalagamy200.github.io/emotion-detector-flask/",
   },
   {
     id: "django-online-course-app",
@@ -229,6 +232,7 @@ export const projects = [
     technologies: ["Python", "Django", "SQL", "Bootstrap"],
     image: djangoCourseImage,
     github: "https://github.com/Mohamedalagamy200/django-online-course-app",
+    live: "https://mohamedalagamy200.github.io/django-online-course-app/",
   },
 ];
 
