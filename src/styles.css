@@ -1124,3 +1124,6 @@ button {
   .project-card:hover, .skill-card:hover, .fact-card:hover, .button:hover { transform: none; }
   .project-card:hover .project-image-content { transform: none; }
 }
+
+.project-image-link{display:block;cursor:pointer;text-decoration:none}
+.project-image-link:focus-visible{outline:2px solid var(--accent,#8b7cf6);outline-offset:3px}

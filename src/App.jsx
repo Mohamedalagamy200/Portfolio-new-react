@@ -312,7 +312,13 @@ function Skills() {
 function ProjectCard({ project }) {
   return (
     <article className="project-card">
-      <div className="project-image">
+      <a
+        className="project-image project-image-link"
+        href={project.live || project.github}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={`Open ${project.title} ${project.live ? "live demo" : "on GitHub"}`}
+      >
         {project.image ? (
           <img
             className="project-image-content"
@@ -326,7 +332,7 @@ function ProjectCard({ project }) {
           </div>
         )}
         <span className="project-category">{project.category}</span>
-      </div>
+      </a>
 
       <div className="project-content">
         <div className="project-topline">
