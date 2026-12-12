@@ -5,6 +5,10 @@ import nexaflowImage from "./assets/images/projects/nexaflow.png";
 import focuslyImage from "./assets/images/projects/focusly.png";
 import weatherAppImage from "./assets/images/projects/weather-app.png";
 import paradiseNurseryImage from "./assets/images/projects/paradise-nursery.png";
+import personalPortfolioImage from "./assets/images/projects/personal-portfolio-website.svg";
+import bookReviewsImage from "./assets/images/projects/book-reviews-api.svg";
+import emotionDetectorImage from "./assets/images/projects/emotion-detector-flask.svg";
+import djangoCourseImage from "./assets/images/projects/django-online-course-app.svg";
 
 export const profile = {
   name: "Mohamed Elagmy",
@@ -177,6 +181,54 @@ export const projects = [
     image: paradiseNurseryImage,
     github: "https://github.com/Mohamedalagamy200/paradise-nursery-shopping-app",
     live: "https://mohamedalagamy200.github.io/paradise-nursery-shopping-app/",
+  },
+  {
+    id: "personal-portfolio-website",
+    title: "Personal Portfolio Website",
+    category: "Responsive Website",
+    status: "Completed",
+    year: "2026",
+    description:
+      "A responsive personal portfolio website built with pure HTML, CSS, and JavaScript — about, skills, projects, and an interactive recommendations form. IBM Full Stack course 3 final project.",
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    image: personalPortfolioImage,
+    github: "https://github.com/Mohamedalagamy200/personal-portfolio-website",
+  },
+  {
+    id: "book-reviews-api",
+    title: "Book Reviews API",
+    category: "REST API",
+    status: "Completed",
+    year: "2026",
+    description:
+      "A RESTful book review API built with Node.js and Express — browse and search books, JWT session authentication, and full review CRUD for logged-in users. IBM Full Stack course 6 final project.",
+    technologies: ["Node.js", "Express.js", "REST API", "JWT"],
+    image: bookReviewsImage,
+    github: "https://github.com/Mohamedalagamy200/book-reviews-api",
+  },
+  {
+    id: "emotion-detector-flask",
+    title: "Emotion Detector",
+    category: "AI Web App",
+    status: "Completed",
+    year: "2026",
+    description:
+      "An AI emotion-detection web app built with Python and Flask — enter any text and get an emotion analysis with the dominant emotion highlighted. IBM Full Stack course 8 final project.",
+    technologies: ["Python", "Flask", "Watson NLP", "JavaScript"],
+    image: emotionDetectorImage,
+    github: "https://github.com/Mohamedalagamy200/emotion-detector-flask",
+  },
+  {
+    id: "django-online-course-app",
+    title: "Django Online Course App",
+    category: "Full-Stack Web App",
+    status: "Completed",
+    year: "2026",
+    description:
+      "An online learning platform built with Django and SQL — course catalog, enrollment, exam submission with automatic grading, and a Django admin. IBM Full Stack course 9 final project.",
+    technologies: ["Python", "Django", "SQL", "Bootstrap"],
+    image: djangoCourseImage,
+    github: "https://github.com/Mohamedalagamy200/django-online-course-app",
   },
 ];
 
